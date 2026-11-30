@@ -35,11 +35,11 @@ Self-proclaimed Laziest YouTuber in the Gaming Universe. Low-energy most days. O
 </tr>
 <tr>
 <td width="50%" align="center">
-<a href="https://doombringerz.com/eclipsecp">
+<a href="https://doombringerz.com/chiarocp">
 <img src="https://raw.githubusercontent.com/Doombringerz/eclipsecp-site/main/banner.png" width="100%" />
 </a>
 <br>
-<b>EclipseCP</b>, community + CMS platform, used in production
+<b>ChiaroCP</b>, community + CMS platform, used in production
 </td>
 <td width="50%" align="center">
 <a href="https://doombringerz.com/hrprotocol">
