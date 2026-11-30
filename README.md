@@ -36,7 +36,7 @@ Self-proclaimed Laziest YouTuber in the Gaming Universe. Low-energy most days. O
 <tr>
 <td width="50%" align="center">
 <a href="https://doombringerz.com/chiarocp">
-<img src="https://raw.githubusercontent.com/Doombringerz/eclipsecp-site/main/banner.png" width="100%" />
+<img src="https://raw.githubusercontent.com/Doombringerz/chiarocp-site/main/banner.png" width="100%" />
 </a>
 <br>
 <b>ChiaroCP</b>, community + CMS platform, used in production
